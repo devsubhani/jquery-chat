@@ -1,2 +1,4 @@
 server/node_modules/
 server/npm-debug.log
+config.bat
+node_modules
