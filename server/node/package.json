@@ -4,7 +4,7 @@
   "description": "Socket.io realtime chat for jquery-chat",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "dependencies": {
     "express": "^4.15.3",
@@ -17,7 +17,7 @@
     "type": "git",
     "url": "https://github.com/lovelle/jquery-chat"
   },
-   "keywords": [
+  "keywords": [
     "socket.io",
     "realtime",
     "jquery-chat"
